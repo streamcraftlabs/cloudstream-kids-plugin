@@ -1,11 +1,14 @@
 # TMDBKids CloudStream Plugin
 
 ![CloudStream](https://img.shields.io/badge/CloudStream-Extension-3B82F6?style=for-the-badge)
-![Family](https://img.shields.io/badge/Rating-Family%20Friendly-10B981?style=for-the-badge)
+![Shortcode](https://img.shields.io/badge/Shortcode-tmdbkids-10B981?style=for-the-badge)
+![Family](https://img.shields.io/badge/Rating-Family%20Friendly-06B6D4?style=for-the-badge)
 ![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-kids-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-kids-plugin/stargazers)
 
 Family-friendly **TMDB** extension (**TMDBKids**) for **CloudStream** providing Kids & Family Movies, TV Series, and Anime up to **4K (2160p)** from 5 concurrent sources (**VidRock**, **VidNest**, **VidLink**, **VixSrc**, and **HiAnime**) with Original Voice audio and built-in multi-language subtitles.
+
+> Looking for the full all-ages catalog (Global Movies, TV Series, Korean/Japanese/Chinese Movies & Series, and Anime)? Check out **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (shortcode: `tmdbhub`).
 
 
 ---
@@ -34,7 +37,13 @@ You can also support ongoing development and maintenance via Crypto (**BTC / USD
 
 1. Open the **CloudStream** app on your Android phone, tablet, or Android TV.
 2. Go to **Settings** → **Extensions** → **Add repository**.
-3. Paste the full repository URL:
+3. Enter the **Shortcode**:
+
+```text
+tmdbkids
+```
+
+*(Or paste the full repository URL directly:)*
 
 ```text
 https://raw.githubusercontent.com/streamcraftlabs/cloudstream-kids-plugin/builds/repo.json

@@ -14,6 +14,7 @@
       --muted: #9ca3af;
       --accent: #2563eb;
       --accent-hover: #1d4ed8;
+      --green: #10b981;
     }
     * { box-sizing: border-box; }
     body {
@@ -91,6 +92,11 @@
       word-break: break-all;
       flex: 1;
     }
+    .shortcode {
+      color: var(--green);
+      font-weight: 700;
+      font-size: 1rem;
+    }
     button.copy {
       background: #1f2937;
       color: var(--text);
@@ -124,7 +130,15 @@
     </a>
 
     <div class="box">
-      <div class="label"><span>Repository URL (Android TV &amp; Mobile)</span></div>
+      <div class="label"><span>Shortcode (Android TV &amp; Mobile)</span></div>
+      <div class="row">
+        <code class="shortcode" id="shortcodeText">tmdbkids</code>
+        <button class="copy" type="button" onclick="copyText('tmdbkids', this)">Copy</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="label"><span>Repository URL</span></div>
       <div class="row">
         <code id="repoUrlText">https://raw.githubusercontent.com/streamcraftlabs/cloudstream-kids-plugin/builds/repo.json</code>
         <button class="copy" type="button" onclick="copyText('https://raw.githubusercontent.com/streamcraftlabs/cloudstream-kids-plugin/builds/repo.json', this)">Copy</button>
