@@ -75,7 +75,7 @@ All sources run concurrently inside **TMDBKids** and fetch their **own independe
 - **Optional Strict Kids Mode:** Switch between **Family (`G / PG / PG-13`)** and **Strict Kids (`G / PG Only`)** right inside Settings.
 - **Strict Original-Voice Filtering:** Automatically filters out regional/dubbed mirrors and selects only sources matching the title's original audio language.
 - **Native On-Device Decryption:** Runs AES-256-GCM, SHA-256, and XSalsa20-Poly1305 directly inside Android without any external server.
-- **Smart Quality Filtering & Deduplication:** Prioritizes **2160p (4K)**, **1080p**, and **720p** *(with safe fallback to the highest available resolution when only SD is present)* with zero duplicate sources or resolutions.
+- **Smart Quality Filtering & Deduplication:** Prioritizes **2160p (4K)**, **1080p**, **720p**, and **480p** *(with safe fallback to the highest available resolution when only lower SD is present)* with zero duplicate sources or resolutions.
 - **Built-in Multi-Language Subtitles:** Attaches clean, normalized soft subtitles from active video sources only, automatically reads CloudStream's **Settings → Subtitles** (*Auto-select* & *Download languages*), and handles protected HiAnime subtitle streams seamlessly.
 
 ---
