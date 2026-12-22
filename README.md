@@ -8,7 +8,7 @@
 
 Family-friendly **TMDB** extension (**TMDBKids**) for **CloudStream** providing Kids & Family Movies, TV Series, and Anime up to **4K (2160p)** from 5 concurrent sources (**VidRock**, **VidNest**, **VidLink**, **VixSrc**, and **HiAnime**) with Original Voice audio and built-in multi-language subtitles.
 
-> Looking for the full all-ages catalog (Global Movies, TV Series, Korean/Japanese/Chinese Movies & Series, and Anime)? Check out **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (shortcode: `tmdbhub`).
+> **Other CloudStream Repositories:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Full Global, Asian & Anime catalog up to 4K) · **[TMDBIndo](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin)** (`tmdbindo` — TMDB catalog with Indonesian subtitles) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Standalone Indonesian subtitle extensions)
 
 
 ---
