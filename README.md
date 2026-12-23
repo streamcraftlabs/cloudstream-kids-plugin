@@ -17,7 +17,13 @@ Family-friendly **TMDB** extension (**TMDBKids**) for **CloudStream** providing 
 
 If you find **TMDBKids** useful, please consider giving this repository a **⭐ Star** on GitHub so more families can discover it!
 
-You can also support ongoing development and maintenance via Crypto (**BTC / USDT**):
+### Card / Google Pay / Apple Pay / PayPal (Instant)
+
+[![Support via SociaBuzz](https://img.shields.io/badge/Donate-Card%20%2F%20GPay%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/tribe)
+
+Instant checkout via **Google Pay**, **Apple Pay**, **Visa / Mastercard**, **PayPal**, or regional e-wallets *(no account required)*: **[sociabuzz.com/craftlabdigital/tribe](https://sociabuzz.com/craftlabdigital/tribe)**
+
+### Crypto (BTC / USDT)
 
 | Network | Asset | Wallet Address | QR Code |
 |---|---|---|---|
