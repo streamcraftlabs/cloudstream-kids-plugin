@@ -5,6 +5,7 @@
 ![Family](https://img.shields.io/badge/Rating-Family%20Friendly-06B6D4?style=for-the-badge)
 ![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-kids-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-kids-plugin/stargazers)
+[![Issues & Requests](https://img.shields.io/badge/Issues%20%26-Requests-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/cloudstream-kids-plugin/issues/new/choose)
 
 Family-friendly **TMDB** extension (**TMDBKids**) for **CloudStream** providing Kids & Family Movies, TV Series, and Anime up to **4K (2160p)** from 5 concurrent sources (**VidRock**, **VidNest**, **VidLink**, **VixSrc**, and **HiAnime**) with Original Voice audio and built-in multi-language subtitles.
 
