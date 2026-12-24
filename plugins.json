@@ -1,0 +1,24 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.themoviedb.org&sz=%size%",
+    "fileHash": "sha256-5e42d9770d35189380df5743fcd4bc6beaf781715bde126f5ebe76e347cd19ff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/cloudstream-kids-plugin",
+    "fileSize": 183474,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 21,
+    "internalName": "TMDBKids",
+    "description": "Family-friendly TMDB provider for Kids & Family Movies, TV Series, and Anime up to 4K via VidRock (Atlas), VidNest (FlixHQ), VidLink, VixSrc, and HiAnime with Original Voice and built-in multi-language subtitles",
+    "url": "https://github.com/streamcraftlabs/cloudstream-kids-plugin/releases/download/v21/TMDBKids.cs3",
+    "name": "TMDBKids"
+  }
+]
