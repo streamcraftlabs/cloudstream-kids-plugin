@@ -1,0 +1,8 @@
+{
+  "name": "TMDBKids CloudStream",
+  "description": "Family-friendly TMDB CloudStream extension repository for Kids & Family Movies, TV Series, and Anime up to 4K with Original Voice and built-in multi-language subtitles",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/streamcraftlabs/cloudstream-kids-plugin/builds/plugins.json"
+  ]
+}
