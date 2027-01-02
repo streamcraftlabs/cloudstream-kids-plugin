@@ -18,18 +18,11 @@ Family-friendly **TMDB** extension (**TMDBKids**) for **CloudStream** providing 
 
 If you find **TMDBKids** useful, please consider giving this repository a **⭐ Star** on GitHub so more families can discover it!
 
-### Card / Google Pay / Apple Pay / PayPal (Instant)
+### SociaBuzz (QRIS, ShopeePay & Crypto)
 
-[![Support via SociaBuzz](https://img.shields.io/badge/Donate-Card%20%2F%20GPay%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/support)
+[![Support via SociaBuzz](https://img.shields.io/badge/Donate-QRIS%20%2F%20ShopeePay%20%2F%20Crypto-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/support)
 
-Instant checkout via **Google Pay**, **Apple Pay**, **Visa / Mastercard**, **PayPal**, or regional e-wallets *(no account required)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
-
-### Crypto (BTC / USDT)
-
-| Network | Asset | Wallet Address | QR Code |
-|---|---|---|---|
-| **Bitcoin** | `BTC` | `bc1qjyghmxasr0rv9yxq9js5wntwv7gxu25dvkagxa` | <img src="assets/btc-qr.png" alt="Bitcoin (BTC) QR Code" width="140"> |
-| **Ethereum (ERC-20) / Arbitrum** | `USDT` | `0x70a2799432e460f9ca67b069184af475686a7a28` | <img src="assets/usdt-erc20-qr.png" alt="USDT Ethereum / Arbitrum QR Code" width="140"> |
+Instant checkout via **QRIS**, **ShopeePay**, or **Crypto** *(automatic supporter activation)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
 
 ---
 
